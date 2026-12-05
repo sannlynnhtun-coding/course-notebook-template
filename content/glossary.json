@@ -1,0 +1,21 @@
+{
+  "Outcome": {
+    "definition": "A skill or action that a learner can demonstrate after a lesson.",
+    "example": "Write a clear subject line that states why an email was sent.",
+    "aliases": [
+      "outcomes"
+    ]
+  },
+  "Practice task": {
+    "definition": "A short activity that lets a learner apply what the lesson taught.",
+    "example": "Write a subject line for a workshop reminder.",
+    "aliases": [
+      "practice tasks"
+    ]
+  },
+  "သင်ယူမှုရလဒ်": {
+    "definition": "သင်ခန်းစာပြီးတဲ့အခါ သင်ယူသူ လုပ်ပြနိုင်မယ့် အရာ။",
+    "example": "အီးမေးလ်အတွက် ရည်ရွယ်ချက်ရှင်းတဲ့ ခေါင်းစဉ်တစ်ကြောင်း ရေးနိုင်ခြင်း။",
+    "aliases": []
+  }
+}

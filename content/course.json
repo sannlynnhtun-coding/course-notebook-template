@@ -1,0 +1,14 @@
+{
+  "title": "Course Notebook",
+  "description": "Plan a short course and write a practice task with two example lessons.",
+  "modules": [
+    {
+      "title": "Build your first course",
+      "myanmarTitle": "ပထမဆုံး သင်တန်းတစ်ခု ဖန်တီးခြင်း",
+      "lessons": [
+        "01-plan-your-course",
+        "02-write-a-practice-task"
+      ]
+    }
+  ]
+}

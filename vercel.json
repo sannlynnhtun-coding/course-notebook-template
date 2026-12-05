@@ -1,0 +1,10 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/:lesson([0-9]{2}-[a-z0-9-]+)", "destination": "/index.html" },
+    { "source": "/:lesson([0-9]{2}-[a-z0-9-]+).html", "destination": "/index.html" }
+  ]
+}
