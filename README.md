@@ -2,6 +2,10 @@
 
 Set up a course with Markdown, React, and Tailwind CSS. The starter includes two example lessons about planning a course, plus one optional Myanmar translation.
 
+![Course Notebook Template cover with a paper notebook and pastel bookmarks](docs/showcase/01-project-cover.png)
+
+## Quick start
+
 1. On GitHub, choose **Use this template** to make your own repository.
 2. Clone your new repository and run `npm ci`.
 3. Run `npm run dev` and open [http://localhost:8000](http://localhost:8000).
@@ -13,3 +17,9 @@ Add a translation by creating a matching `-mm.md` file, such as `01-introduction
 Restart `npm run dev` after editing the course. Run `npm run typecheck`, `npm run build`, and `npm run verify` to validate it. Use `npm start` to serve an existing build. Set `PORT` to use a different local port.
 
 To deploy on Vercel, import your new repository. The included configuration builds the site into `dist/` and sends lesson URLs to the React app.
+
+## Showcase
+
+![Illustration of the lesson notebook with a sidebar, pastel bookmarks, a mentor note, and self-review controls](docs/showcase/02-lesson-preview.png)
+
+![From notes to a course: use the template, write in Markdown, then open your course](docs/showcase/03-setup-workflow.png)
